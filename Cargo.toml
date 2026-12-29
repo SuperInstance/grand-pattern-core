@@ -5,4 +5,10 @@ edition = "2021"
 description = "The unified Grand Pattern core — mono vibe, pluggable JEPA, venue-as-agent, topology generators"
 license = "MIT"
 
+repository = "https://github.com/SuperInstance/grand-pattern-core"
+homepage = "https://github.com/SuperInstance/grand-pattern-core"
+documentation = "https://docs.rs/grand-pattern-core"
+readme = "README.md"
+keywords = ["grand", "pattern", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
